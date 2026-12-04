@@ -2,9 +2,26 @@ $brand-color: #55735f;
 $background-color: #fff;
 $background-tertiary-color: #eff0e7;
 $background-secondary-color: #eae6dc;
+$background-default-color: #f5f3ee;
+$button-color-tertiary: #e3ddc9;
 
 $text-color: #2f3a32;
 
 :root {
-  --font-family: 'Roboto', sans-serif;
+  // --font-family: 'Roboto', sans-serif;
+  --bg-page: #ffffff;
+  --bg-surface: #f5f3ee;
+  --bg-button: #e3e1d8;
+  --bg-button-hover: #d6d3c7;
+  --border-card: #e7e4dc;
+  --border-button: #c8c4b8;
+
+  --text-primary: #2f2f2c;
+  --text-secondary: #5e5d58;
+  --text-muted: #8c8a84;
+
+  --font-sans: system-ui, -apple-system, 'Roboto', Arial, sans-serif;
+  --container-max: 1160px;
+  --radius-card: 8px;
+  --radius-btn: 6px;
 }

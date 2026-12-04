@@ -1,0 +1,81 @@
+.services {
+  padding: 44px 0 64px;
+}
+
+.services__title {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  padding: 24px 22px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-card);
+}
+
+.service-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  margin-bottom: 18px;
+  border: 1.5px solid var(--text-primary);
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1;
+  color: var(--text-primary);
+}
+
+.service-card__title {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+
+.service-card__text {
+  margin: 0 0 22px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.service-card__button {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  background-color: var(--bg-button);
+  border: 1px solid var(--border-button);
+  border-radius: var(--radius-btn);
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.service-card__button:hover,
+.service-card__button:focus-visible {
+  background-color: var(--bg-button-hover);
+}
