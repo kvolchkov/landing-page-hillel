@@ -1,0 +1,17 @@
+@use 'vars' as vars;
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: 400;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+.container {
+}
+
+.visually__hidden {
+}

@@ -1,0 +1,15 @@
+@use 'normalize';
+@use 'vars';
+@use 'global';
+
+@use 'parts/buttons';
+@use 'parts/header';
+@use 'parts/space';
+@use 'parts/services';
+@use 'parts/clients';
+@use 'parts/faq';
+@use 'parts/first_step';
+@use 'parts/footer';
+
+@use 'media/mobile';
+@use 'media/tablet';
