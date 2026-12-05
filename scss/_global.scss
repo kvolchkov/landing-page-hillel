@@ -16,10 +16,12 @@ body {
 }
 
 .container {
-  width: 100%;
-  max-width: var(--container-max);
-  margin: 0 auto;
-  padding: 0 20px;
+  // width: 100%;
+  // max-width: var(--container-max);
+  // margin: 0 auto;
+  // padding: 0 20px;
+  padding: 0 max(15px, calc((100vw - vars.$container-size) / 2));
+  box-sizing: border-box;
 }
 
 .visually__hidden {
