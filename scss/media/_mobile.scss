@@ -1,0 +1,35 @@
+@use '../vars' as vars;
+
+@media screen and (max-width: 360px){
+    
+    .header{
+        padding: 12px 8px;
+        display: grid;
+        gap: 12px;
+    }
+
+    .space{
+        padding:0;
+        margin:0;
+        
+        &__box{
+            padding-top: 120px;
+            padding-left: 8px;
+            padding-right: 8px;
+        }
+        
+         &__title{
+            font-size: 36px;
+            letter-spacing: -0.02em;
+        }
+        &__text {
+            font-size: 18px;
+            padding-left: 2px;
+            padding-right: 2px;
+            margin-bottom: 40px;
+            color: #2F3A32;
+        }
+    }
+
+
+}   
