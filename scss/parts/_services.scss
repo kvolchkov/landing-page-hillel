@@ -1,5 +1,5 @@
 .services {
-  padding: 44px 0 64px;
+  padding: 100px 0 100px;
 }
 
 .services__title {
@@ -28,20 +28,27 @@
 }
 
 .service-card__icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+  display: block;
   width: 22px;
   height: 22px;
   margin-bottom: 18px;
-  border: 1.5px solid var(--text-primary);
-  border-radius: 50%;
-  font-size: 0.8rem;
-  font-weight: 700;
-  font-style: normal;
-  line-height: 1;
-  color: var(--text-primary);
 }
+
+// .service-card__icon {
+//   display: inline-flex;
+//   align-items: center;
+//   justify-content: center;
+//   width: 22px;
+//   height: 22px;
+//   margin-bottom: 18px;
+//   border: 1.5px solid var(--text-primary);
+//   border-radius: 50%;
+//   font-size: 0.8rem;
+//   font-weight: 700;
+//   font-style: normal;
+//   line-height: 1;
+//   color: var(--text-primary);
+// }
 
 .service-card__title {
   margin: 0 0 12px;
