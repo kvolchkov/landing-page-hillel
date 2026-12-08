@@ -1,0 +1,60 @@
+@use '../vars' as vars;
+
+.faq {
+  width: 100%;
+  max-width: 1440px;
+  max-height: 743px;
+  padding: 50px;
+  box-sizing: border-box;
+  background-color: vars.$background-color;
+  color: vars.$text-color;
+}
+
+.faq__page {
+  width: 100%;
+  max-width: 1200px;
+  max-height: 645px;
+  margin-inline: auto;
+  background-color: vars.$background-default-color;
+  gap: 48px;
+  padding: 64px;
+}
+
+.faq__header {
+  margin: 0 auto 24px;
+  max-width: 187px;
+  max-height: 61px;
+}
+
+.faq__title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  letter-spacing: -2%;
+}
+
+.faq__description {
+  color: vars.$text-secondary-color;
+  margin: 0px;
+  font-size: 20px;
+  font-weight: 400px;
+}
+
+.faq__accordions {
+  margin: 0 auto 24px;
+  max-width: 640px;
+  max-height: 408px;
+}
+
+.accordion {
+  max-height: 128px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+}
+
+.accordion__content {
+  display: none;
+  overflow: hidden;
+}
