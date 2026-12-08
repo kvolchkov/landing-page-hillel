@@ -1,0 +1,45 @@
+// @media (max-width: 1200px) {
+//   .services__grid {
+//     grid-template-columns: repeat(2, minmax(0, 1fr));
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .about {
+//     padding-block: 64px 16px 64px;
+
+//     &__card {
+//       grid-template-columns: 1fr;
+//       gap: 24px;
+//       padding: 16px;
+//     }
+//   }
+//   .about__card {
+//     grid-template-columns: minmax(0, 1fr);
+//     gap: 28px;
+//     padding: 24px;
+//   }
+// }
+
+@use '../vars' as *;
+
+@media (min-width: 768px) and (max-width: 1042px) {
+  .about {
+    padding: 64px 16px 64px;
+
+    &__card {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 24px;
+    }
+  }
+
+  .services {
+    padding: 64px 16px 64px;
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+  }
+}

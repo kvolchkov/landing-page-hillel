@@ -9,19 +9,17 @@ $container-size: 1440px;
 $text-color: #2f3a32;
 
 :root {
-  // --font-family: 'Roboto', sans-serif;
   --bg-page: #ffffff;
   --bg-surface: #f5f3ee;
-  --bg-button: #e3e1d8;
+  --bg-button: #e3ddc9;
   --bg-button-hover: #d6d3c7;
   --border-card: #e7e4dc;
-  --border-button: #c8c4b8;
+  --border-button: #70796f;
 
-  --text-primary: #2f2f2c;
-  --text-secondary: #5e5d58;
-  --text-muted: #8c8a84;
+  --text-primary: #2f3a32;
+  --text-secondary: #70796f;
 
-  --font-sans: system-ui, -apple-system, 'Roboto', Arial, sans-serif;
+  --font-sans: system-ui, -apple-system, 'Inter', Arial, sans-serif;
   --container-max: 1160px;
   --radius-card: 8px;
   --radius-btn: 6px;

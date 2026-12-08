@@ -313,13 +313,12 @@ template {
 :root {
   --bg-page: #ffffff;
   --bg-surface: #f5f3ee;
-  --bg-button: #e3e1d8;
+  --bg-button: #e3ddc9;
   --bg-button-hover: #d6d3c7;
   --border-card: #e7e4dc;
-  --border-button: #c8c4b8;
-  --text-primary: #2f2f2c;
-  --text-secondary: #5e5d58;
-  --text-muted: #8c8a84;
+  --border-button: #70796f;
+  --text-primary: #2f3a32;
+  --text-secondary: #70796f;
   --font-sans: system-ui, -apple-system, 'Inter', Arial, sans-serif;
   --container-max: 1160px;
   --radius-card: 8px;
@@ -347,7 +346,6 @@ template {
   font-style: normal;
   font-display: swap;
 }
-
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -403,13 +401,13 @@ body {
   margin: 0 0 18px;
   font-size: 1rem;
   font-weight: 400;
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 .about__text {
   margin: 0 0 16px;
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-primary);
 }
 
 .about__text:last-child {
@@ -489,20 +487,65 @@ body {
   background-color: var(--bg-button-hover);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 767.98px) {
+  .container {
+    padding: 0;
+  }
+  .about {
+    padding: 0px;
+  }
+  .about__card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 72px 24px 72px;
+  }
+  .about__image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  .about__title {
+    margin: 0 0 24px;
+    overflow-wrap: anywhere;
+  }
+  .about__subtitle {
+    margin: 0 0 24px;
+  }
+  .about__text {
+    margin: 0 0 24px;
+  }
+  .about__text:last-child {
+    margin-bottom: 0;
+  }
+  .services {
+    padding: 48px 12px;
+  }
+  .services__title {
+    text-align: center;
+  }
   .services__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding-inline: 12px;
   }
 }
-@media (max-width: 768px) {
+@media (min-width: 768px) and (max-width: 1042px) {
+  .about {
+    padding: 64px 16px 64px;
+  }
   .about__card {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 28px;
+    grid-template-columns: 1fr;
+    gap: 24px;
     padding: 24px;
   }
-}
-@media (max-width: 560px) {
+  .services {
+    padding: 64px 16px 64px;
+  }
   .services__grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
   }
 } /*# sourceMappingURL=style.css.map */
