@@ -47,14 +47,60 @@
 }
 
 .accordion {
-  max-height: 128px;
-  cursor: pointer;
-  border: none;
-  outline: none;
-  transition: 0.4s;
+  max-width: 640px;
+  // max-height: 54px;
+  margin: 8px;
 }
 
-.accordion__content {
+.accordion:has(.accordion-input:checked) {
+  border: 1px solid vars.$border-color;
+  border-radius: 8px;
+}
+
+.accordion-input {
   display: none;
+}
+
+.accordion-label {
+  display: block;
+  cursor: pointer;
+  padding: 16px;
+  background-color: vars.$background-secondary-color;
+  font-weight: 600px;
+  border: 1px;
+  border-radius: 8px;
+  border-color: vars.$border-color;
+}
+
+.accordion-content {
+  max-height: 0;
+  margin: 0;
   overflow: hidden;
+  padding: 0 1em;
+  border-radius: 0 0 6px 6px;
+  transition:
+    max-height 0.35s ease,
+    padding 0.35s ease;
+}
+
+.accordion-content p {
+  margin-top: 0;
+}
+
+.accordion-input:checked ~ .accordion-content {
+  max-height: 128px;
+  background-color: vars.$background-default-color;
+}
+
+.accordion-input:checked ~ .accordion-label {
+  background-color: vars.$background-default-color;
+}
+
+.accordion-label::after {
+  content: '+';
+  float: right;
+}
+
+.accordion-input:checked + .accordion-label::after {
+  content: '-';
 }
