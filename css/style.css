@@ -493,174 +493,6 @@ body {
   gap: 16px;
 }
 
-@media screen and (max-width: 768px) {
-  .header {
-    display: grid;
-    grid-template-columns: 1fr auto auto;
-    align-items: center;
-    gap: 16px;
-    position: relative;
-    padding: 16px 17px;
-  }
-  .header__text {
-    font-size: 16px;
-  }
-  .header__nav {
-    position: static;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  .header__list {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 20px;
-    background-color: #f0e6ce;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-10px);
-    transition: 0.3s ease;
-  }
-  .header__toggle {
-    display: block;
-    position: relative;
-    width: 24px;
-    height: 24px;
-    cursor: pointer;
-  }
-  .header__toggle span {
-    position: absolute;
-    left: 0;
-    width: 16px;
-    height: 2px;
-    background-color: #2F3A32;
-    transition: 0.3s ease;
-    border-radius: 2px;
-  }
-  .header__toggle span:nth-child(1) {
-    top: 5px;
-  }
-  .header__toggle span:nth-child(2) {
-    top: 13px;
-    transform: translateY(-50%);
-  }
-  .header__toggle span:nth-child(3) {
-    top: 18px;
-  }
-  .header #nav-toggle:checked ~ .header__list {
-    padding: 20px 0;
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-  .header #nav-toggle:checked ~ .header__toggle span:nth-child(1) {
-    top: 50%;
-    transform: translateY(-50%) rotate(45deg);
-  }
-  .header #nav-toggle:checked ~ .header__toggle span:nth-child(2) {
-    opacity: 0;
-  }
-  .header #nav-toggle:checked ~ .header__toggle span:nth-child(3) {
-    bottom: auto;
-    top: 50%;
-    transform: translateY(-50%) rotate(-45deg);
-  }
-  .header #nav-toggle:focus-visible ~ .header__toggle {
-    outline: 2px solid #1d284b;
-    outline-offset: 3px;
-    border-radius: 4px;
-  }
-  .header .book__button {
-    width: fit-content;
-    min-width: 0;
-    white-space: nowrap;
-    padding: 8px 8px;
-    font-size: 0px;
-    color: #FAF9F4;
-    line-height: 1;
-  }
-  .header .book__button::after {
-    content: "Записатися";
-    font-size: 16px;
-    color: #FAF9F4;
-    line-height: 1.2;
-  }
-  .space {
-    padding: 64px 16px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  .space__box {
-    padding-top: 96px;
-    padding-bottom: 96px;
-    max-width: 736px;
-  }
-  .space__title {
-    font-size: 48px;
-    letter-spacing: -0.02em;
-    padding: 0;
-  }
-  .space__text {
-    font-size: 32px;
-    letter-spacing: 0;
-    flex-wrap: wrap;
-    padding-left: 30px;
-    padding-right: 30px;
-  }
-  .space .book__button {
-    padding: 12px 38px;
-  }
-  .space__buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    align-items: stretch;
-    width: fit-content;
-  }
-}
-@media screen and (max-width: 360px) {
-  .header {
-    padding: 12px 8px;
-    display: grid;
-    gap: 12px;
-  }
-  .space {
-    padding: 0;
-    margin: 0;
-  }
-  .space__box {
-    padding-top: 120px;
-    padding-left: 8px;
-    padding-right: 8px;
-  }
-  .space__title {
-    font-size: 36px;
-    letter-spacing: -0.02em;
-  }
-  .space__text {
-    font-size: 18px;
-    padding-left: 2px;
-    padding-right: 2px;
-    margin-bottom: 40px;
-    color: #2F3A32;
-  }
-}
-
-.container {
-  width: 100%;
-  max-width: 1440px;
-  margin: 0 auto;
-}
-
 .testimonials {
   width: 100%;
   max-width: 1440px;
@@ -911,6 +743,167 @@ body {
     display: flex;
     justify-content: space-between;
     gap: 12px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    padding: 16px 17px;
+  }
+  .header__text {
+    font-size: 16px;
+  }
+  .header__nav {
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .header__list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    background-color: #f0e6ce;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: 0.3s ease;
+  }
+  .header__toggle {
+    display: block;
+    position: relative;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+  }
+  .header__toggle span {
+    position: absolute;
+    left: 0;
+    width: 16px;
+    height: 2px;
+    background-color: #2F3A32;
+    transition: 0.3s ease;
+    border-radius: 2px;
+  }
+  .header__toggle span:nth-child(1) {
+    top: 5px;
+  }
+  .header__toggle span:nth-child(2) {
+    top: 13px;
+    transform: translateY(-50%);
+  }
+  .header__toggle span:nth-child(3) {
+    top: 18px;
+  }
+  .header #nav-toggle:checked ~ .header__list {
+    padding: 20px 0;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .header #nav-toggle:checked ~ .header__toggle span:nth-child(1) {
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+  }
+  .header #nav-toggle:checked ~ .header__toggle span:nth-child(2) {
+    opacity: 0;
+  }
+  .header #nav-toggle:checked ~ .header__toggle span:nth-child(3) {
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%) rotate(-45deg);
+  }
+  .header #nav-toggle:focus-visible ~ .header__toggle {
+    outline: 2px solid #1d284b;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .header .book__button {
+    width: fit-content;
+    min-width: 0;
+    white-space: nowrap;
+    padding: 8px 8px;
+    font-size: 0px;
+    color: #FAF9F4;
+    line-height: 1;
+  }
+  .header .book__button::after {
+    content: "Записатися";
+    font-size: 16px;
+    color: #FAF9F4;
+    line-height: 1.2;
+  }
+  .space {
+    padding: 64px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .space__box {
+    padding-top: 96px;
+    padding-bottom: 96px;
+    max-width: 736px;
+  }
+  .space__title {
+    font-size: 48px;
+    letter-spacing: -0.02em;
+    padding: 0;
+  }
+  .space__text {
+    font-size: 32px;
+    letter-spacing: 0;
+    flex-wrap: wrap;
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+  .space .book__button {
+    padding: 12px 38px;
+  }
+  .space__buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+    width: fit-content;
+  }
+}
+@media screen and (max-width: 360px) {
+  .header {
+    padding: 12px 8px;
+    display: grid;
+    gap: 12px;
+  }
+  .space {
+    padding: 0;
+    margin: 0;
+  }
+  .space__box {
+    padding-top: 120px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .space__title {
+    font-size: 36px;
+    letter-spacing: -0.02em;
+  }
+  .space__text {
+    font-size: 18px;
+    padding-left: 2px;
+    padding-right: 2px;
+    margin-bottom: 40px;
+    color: #2F3A32;
   }
 }
 
