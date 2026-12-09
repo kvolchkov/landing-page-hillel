@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,9 +7,52 @@
     <title>Document</title>
   </head>
   <body>
-    <header class="header"></header>
+    <header class="header container">
+      <strong class="header__text">Сергій Шевченко</strong>
+      <nav class="header__nav">
+        <input type="checkbox" id="nav-toggle" class="visually-hidden">
+        <ul class="header__list">
+                <li class="header__list-item">
+                    <a class="header__link" href="#">
+                        Про мене
+                    </a>
+                </li>
+                <li class="header__list-item">
+                    <a class="header__link header__link--active" href="#">
+                        Послуги
+                    </a>
+                </li>
+                <li class="header__list-item">
+                    <a class="header__link" href="#">
+                        Відгуки
+                    </a>
+                </li>
+                <li class="header__list-item">
+                    <a class="header__link" href="#">
+                        Питання
+                    </a>
+                </li>
+                <li class="header__list-item">
+                    <a class="header__link" href="#">
+                        Контакти
+                    </a>
+                </li>
+        </ul>
+        <label for="nav-toggle" class="header__toggle"><span></span><span></span><span></span></label>
+      </nav>
+      <button class="book__button">Записатися на консультацію</button>
+    </header>
     <main class="main">
-      <section class="space"></section>
+      <section class="space">
+        <div class="space__box">
+            <h1 class="space__title">Простір, де можна видихнути</h1>
+            <p class="space__text">Психологічна підтримка для дорослих у Харкові — очно та онлайн. Конфіденційно, дбайливо, без осуду.</p>
+            <div class="space__buttons">
+                <button class="more__button">Дізнатися більше</button>
+                <button class="book__button">Записатися на консультацію</button>
+            </div>
+        </div>
+      </section>
       <section class="services"></section>
       <section class="testimonials container">
         <div class="testimonials_card">

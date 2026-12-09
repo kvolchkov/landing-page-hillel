@@ -1,17 +1,46 @@
 @use 'vars' as vars;
 
 @font-face {
-  font-family: 'Roboto';
-  src: url('../fonts/Roboto-Regular.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Inter 24pt';
+  src: url('..//fonts/inter/Inter24pt-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter 24pt';
+  src: url('..//fonts/inter/Inter24pt-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter 24pt';
+  src: url('..//fonts/inter/Inter28pt-Bold.woff2') format('woff2');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
 }
 
 body {
-  font-family: 'Roboto', sans-serif;
+  font-family: 'Inter 24pt', sans-serif;
 }
 
 .container {
-  width: 100%;
-  max-width: 1440px;
-  margin: 0 auto;
+  padding: 0 max(15px, calc((100vw - vars.$container-size) / 2));
+  box-sizing: border-box;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
