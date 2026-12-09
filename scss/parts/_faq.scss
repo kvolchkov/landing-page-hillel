@@ -1,0 +1,111 @@
+@use '../vars' as vars;
+
+.faq {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  max-height: 743px;
+  padding: 50px;
+  box-sizing: border-box;
+  background-color: vars.$background-color;
+  color: vars.$text-color;
+
+  &__page {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1200px;
+    max-height: 645px;
+    margin-inline: auto;
+    background-color: vars.$background-default-color;
+    gap: 48px;
+    padding: 64px;
+  }
+
+  &__header {
+    margin: 0 auto 24px;
+    max-width: 187px;
+    max-height: 61px;
+  }
+
+  &__title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: -2%;
+  }
+
+  &__description {
+    color: vars.$text-secondary-color;
+    margin: 0px;
+    font-size: 20px;
+    font-weight: 400px;
+    text-align: center;
+  }
+
+  &__accordions {
+    margin: 0 auto 24px;
+    max-width: 640px;
+    max-height: 408px;
+  }
+}
+
+.accordion {
+  max-width: 640px;
+  margin: 8px;
+
+  &__input {
+    display: none;
+  }
+
+  &__label {
+    display: block;
+    cursor: pointer;
+    padding: 16px;
+    background-color: vars.$background-secondary-color;
+    font-weight: 600px;
+    border: 1px;
+    border-radius: 8px;
+    border-color: vars.$border-color;
+  }
+
+  &__content {
+    max-height: 0;
+    margin: 0;
+    overflow: hidden;
+    padding: 0 1em;
+    border-radius: 0 0 6px 6px;
+    transition:
+      max-height 0.35s ease,
+      padding 0.35s ease;
+  }
+
+  &__text {
+    margin-top: 0;
+  }
+
+  &__input:checked ~ .accordion__content {
+    max-height: 1000px;
+    background-color: vars.$background-default-color;
+  }
+
+  &__input:checked ~ .accordion__label {
+    background-color: vars.$background-default-color;
+  }
+
+  &__label::after {
+    content: '+';
+    float: right;
+  }
+
+  &__input:checked + .accordion__label::after {
+    content: '-';
+  }
+}
+
+.accordion:has(.accordion__input:checked) {
+  border: 1px solid vars.$border-color;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+}

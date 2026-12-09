@@ -1,163 +1,197 @@
 @use '../vars' as vars;
 
-@media screen and (max-width: 768px){
+@media screen and (max-width: 768px) {
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    padding: 16px 17px;
 
-    .header {
-        display: grid;
-        grid-template-columns: 1fr auto auto;
-        align-items: center;
-        gap: 16px;
-        position: relative;
-        padding: 16px 17px;
-
-        &__text {
-            font-size: 16px;
-        }
-
-        &__nav {
-            position: static;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        &__list {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            width: 100%;
-            padding: 0;
-            margin: 0;
-
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            align-items: center;
-            gap: 20px;
-
-            background-color: #f0e6ce;
-
-            opacity: 0;
-            visibility: hidden;
-            transform: translateY(-10px);
-            transition: 0.3s ease;
-        }
-
-        &__toggle {
-            display: block;
-            position: relative;
-            width: 24px;
-            height: 24px;
-            cursor: pointer;
-
-            span {
-                position: absolute;
-                left: 0;
-                width: 16px;
-                height: 2px;
-                background-color: #2F3A32;
-                transition: 0.3s ease;
-                border-radius: 2px;
-
-                &:nth-child(1) {
-                    top: 5px;
-                }
-
-                &:nth-child(2) {
-                    top: 13px;
-                    transform: translateY(-50%);
-                }
-
-                &:nth-child(3) {
-                    top: 18px;
-                }
-            }
-        }
-        #nav-toggle:checked ~ .header__list {
-            padding: 20px 0;
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
-
-        #nav-toggle:checked ~ .header__toggle {
-            span:nth-child(1) {
-                top: 50%;
-                transform: translateY(-50%) rotate(45deg);
-            }
-
-            span:nth-child(2) {
-                opacity: 0;
-            }
-
-            span:nth-child(3) {
-                bottom: auto;
-                top: 50%;
-                transform: translateY(-50%) rotate(-45deg);
-            }
-        }
-
-        #nav-toggle:focus-visible ~ .header__toggle {
-            outline: 2px solid #1d284b;
-            outline-offset: 3px;
-            border-radius: 4px;
-        }
-        .book__button {
-            width: fit-content;
-            min-width: 0;
-            white-space: nowrap;
-            padding: 8px 8px;
-            font-size: 0px;
-            color: #FAF9F4;
-            line-height: 1;
-
-            &::after {
-                content: "Записатися";
-                font-size: 16px;
-                color: #FAF9F4;
-                line-height: 1.2;
-            }
-        }
+    &__text {
+      font-size: 16px;
     }
-    .space{
-        padding: 64px 16px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        
-        &__box{
-            padding-top: 96px;
-            padding-bottom: 96px;
-            max-width: 736px;
 
-        }
-        
-        &__title{
-            font-size: 48px;
-            letter-spacing: -0.02em;
-            padding: 0;
-        }
-        
-        &__text {
-            font-size: 32px;
-            letter-spacing: 0;
-            flex-wrap: wrap;
-            padding-left: 30px;
-            padding-right: 30px;
-        }
-        
-        .book__button{
-            padding: 12px 38px;
-        }
-        
-        &__buttons{
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            align-items: stretch;
-            width: fit-content;
-        }   
+    &__nav {
+      position: static;
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
-    
 
+    &__list {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      padding: 0;
+      margin: 0;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 20px;
+
+      background-color: #f0e6ce;
+
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-10px);
+      transition: 0.3s ease;
+    }
+
+    &__toggle {
+      display: block;
+      position: relative;
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+
+      span {
+        position: absolute;
+        left: 0;
+        width: 16px;
+        height: 2px;
+        background-color: #2f3a32;
+        transition: 0.3s ease;
+        border-radius: 2px;
+
+        &:nth-child(1) {
+          top: 5px;
+        }
+
+        &:nth-child(2) {
+          top: 13px;
+          transform: translateY(-50%);
+        }
+
+        &:nth-child(3) {
+          top: 18px;
+        }
+      }
+    }
+    #nav-toggle:checked ~ .header__list {
+      padding: 20px 0;
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    #nav-toggle:checked ~ .header__toggle {
+      span:nth-child(1) {
+        top: 50%;
+        transform: translateY(-50%) rotate(45deg);
+      }
+
+      span:nth-child(2) {
+        opacity: 0;
+      }
+
+      span:nth-child(3) {
+        bottom: auto;
+        top: 50%;
+        transform: translateY(-50%) rotate(-45deg);
+      }
+    }
+
+    #nav-toggle:focus-visible ~ .header__toggle {
+      outline: 2px solid #1d284b;
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    .book__button {
+      width: fit-content;
+      min-width: 0;
+      white-space: nowrap;
+      padding: 8px 8px;
+      font-size: 0px;
+      color: #faf9f4;
+      line-height: 1;
+
+      &::after {
+        content: 'Записатися';
+        font-size: 16px;
+        color: #faf9f4;
+        line-height: 1.2;
+      }
+    }
+  }
+  .space {
+    padding: 64px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &__box {
+      padding-top: 96px;
+      padding-bottom: 96px;
+      max-width: 736px;
+    }
+
+    &__title {
+      font-size: 48px;
+      letter-spacing: -0.02em;
+      padding: 0;
+    }
+
+    &__text {
+      font-size: 32px;
+      letter-spacing: 0;
+      flex-wrap: wrap;
+      padding-left: 30px;
+      padding-right: 30px;
+    }
+
+    .book__button {
+      padding: 12px 38px;
+    }
+
+    &__buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: stretch;
+      width: fit-content;
+    }
+  }
+  .testimonials {
+    padding: 24px;
+
+    &__card {
+      padding: 24px;
+    }
+
+    &__article-grid {
+      grid-template-columns: 1fr;
+    }
+
+    &__article {
+      max-width: none;
+    }
+  }
+  .faq {
+    max-height: none;
+    padding: 24px;
+
+    &__page {
+      max-height: none;
+      padding: 24px;
+    }
+
+    &__accordions {
+      max-height: none;
+    }
+  }
+
+  .accordion {
+    margin: 8px 0;
+
+    &__label {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  }
 }
