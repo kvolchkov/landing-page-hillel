@@ -496,6 +496,7 @@ body {
 .testimonials {
   width: 100%;
   max-width: 1440px;
+  margin-inline: auto;
   max-height: none;
   padding: 50px;
   box-sizing: border-box;
@@ -625,6 +626,7 @@ body {
 .faq {
   width: 100%;
   max-width: 1440px;
+  margin-inline: auto;
   max-height: 743px;
   padding: 50px;
   box-sizing: border-box;
