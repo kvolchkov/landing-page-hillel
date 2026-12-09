@@ -11,6 +11,7 @@
 }
 
 .faq__page {
+  box-sizing: border-box;
   width: 100%;
   max-width: 1200px;
   max-height: 645px;
@@ -38,6 +39,7 @@
   margin: 0px;
   font-size: 20px;
   font-weight: 400px;
+  text-align: center;
 }
 
 .faq__accordions {
@@ -88,7 +90,7 @@
 }
 
 .accordion-input:checked ~ .accordion-content {
-  max-height: 128px;
+  max-height: 1000px;
   background-color: vars.$background-default-color;
 }
 
@@ -103,4 +105,27 @@
 
 .accordion-input:checked + .accordion-label::after {
   content: '-';
+}
+
+@media (max-width: 768px) {
+  .faq,
+  .faq__page,
+  .faq__accordions {
+    max-height: none;
+  }
+
+  .faq,
+  .faq__page {
+    padding: 24px;
+  }
+
+  .accordion {
+    margin: 8px 0;
+  }
+
+  .accordion-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
 }
