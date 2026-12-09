@@ -156,7 +156,6 @@
       width: fit-content;
     }
   }
-
   .testimonials {
     padding: 24px;
 
@@ -170,6 +169,29 @@
 
     &__article {
       max-width: none;
+    }
+  }
+  .faq {
+    max-height: none;
+    padding: 24px;
+
+    &__page {
+      max-height: none;
+      padding: 24px;
+    }
+
+    &__accordions {
+      max-height: none;
+    }
+  }
+
+  .accordion {
+    margin: 8px 0;
+
+    &__label {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
     }
   }
 }

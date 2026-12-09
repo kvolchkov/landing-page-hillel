@@ -503,38 +503,17 @@ body {
   background-color: #fff;
   color: #2f3a32;
 }
-
-.testimonials_card {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 1200px;
-  max-height: none;
-  margin-inline: auto;
-  background-color: #f5f3ee;
-  gap: 48px;
-  padding: 64px;
-}
-
 .testimonials__article-heading {
   margin-bottom: 24px;
   max-width: 222px;
   max-height: 61px;
 }
-
 .testimonials__title {
   font-size: 24px;
   font-weight: 600;
   margin-bottom: 8px;
   letter-spacing: -2%;
 }
-
-.testimonials__description {
-  color: #70796f;
-  margin: 0px;
-  font-size: 20px;
-  font-weight: 400px;
-}
-
 .testimonials__article-grid {
   display: grid;
   justify-content: end;
@@ -546,7 +525,16 @@ body {
   grid-auto-columns: auto;
   gap: 24px;
 }
-
+.testimonials__card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  max-height: none;
+  margin-inline: auto;
+  background-color: #f5f3ee;
+  gap: 48px;
+  padding: 64px;
+}
 .testimonials__article {
   display: flex;
   flex-direction: column;
@@ -561,17 +549,7 @@ body {
   box-sizing: border-box;
   min-width: 0;
 }
-
-.article__header {
-  margin: 0;
-  max-width: 278px;
-  max-height: none;
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: -2%;
-}
-
-.article__avatar-block {
+.testimonials__avatar-block {
   box-sizing: border-box;
   max-width: 278px;
   max-height: none;
@@ -579,14 +557,7 @@ body {
   align-items: center;
   gap: 16px;
 }
-
-.article__avatar {
-  max-width: 40px;
-  max-height: 40px;
-  border-radius: 50%;
-}
-
-.avatar-block__info {
+.testimonials__avatar-info {
   display: flex;
   flex-direction: column;
   max-width: 225px;
@@ -594,35 +565,38 @@ body {
   min-width: 0;
   overflow-wrap: anywhere;
 }
-
-.avatar-block__header {
+.testimonials__avatar-description {
+  color: #70796f;
+  font-size: 16px;
+  font-weight: 400;
+  margin-top: 8px;
+}
+.testimonials__description {
+  color: #70796f;
+  margin: 0px;
+  font-size: 20px;
+  font-weight: 400px;
+}
+.testimonials__article-header {
+  margin: 0;
+  max-width: 278px;
+  max-height: none;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -2%;
+}
+.testimonials__avatar {
+  max-width: 40px;
+  max-height: 40px;
+  border-radius: 50%;
+}
+.testimonials__avatar-header {
   color: #70796f;
   font-size: 16px;
   font-weight: 600;
   margin: 0px;
 }
 
-.avatar-block__description {
-  color: #70796f;
-  font-size: 16px;
-  font-weight: 400;
-  margin-top: 8px;
-}
-
-@media (max-width: 768px) {
-  .testimonials {
-    padding: 24px;
-  }
-  .testimonials_card {
-    padding: 24px;
-  }
-  .testimonials__article-grid {
-    grid-template-columns: 1fr;
-  }
-  .testimonials__article {
-    max-width: none;
-  }
-}
 .faq {
   width: 100%;
   max-width: 1440px;
@@ -633,7 +607,6 @@ body {
   background-color: #fff;
   color: #2f3a32;
 }
-
 .faq__page {
   box-sizing: border-box;
   width: 100%;
@@ -644,20 +617,17 @@ body {
   gap: 48px;
   padding: 64px;
 }
-
 .faq__header {
   margin: 0 auto 24px;
   max-width: 187px;
   max-height: 61px;
 }
-
 .faq__title {
   font-size: 24px;
   font-weight: 600;
   margin-bottom: 8px;
   letter-spacing: -2%;
 }
-
 .faq__description {
   color: #70796f;
   margin: 0px;
@@ -665,7 +635,6 @@ body {
   font-weight: 400px;
   text-align: center;
 }
-
 .faq__accordions {
   margin: 0 auto 24px;
   max-width: 640px;
@@ -676,17 +645,10 @@ body {
   max-width: 640px;
   margin: 8px;
 }
-
-.accordion:has(.accordion-input:checked) {
-  border: 1px solid #ddd6c4;
-  border-radius: 8px;
-}
-
-.accordion-input {
+.accordion__input {
   display: none;
 }
-
-.accordion-label {
+.accordion__label {
   display: block;
   cursor: pointer;
   padding: 16px;
@@ -696,8 +658,7 @@ body {
   border-radius: 8px;
   border-color: #ddd6c4;
 }
-
-.accordion-content {
+.accordion__content {
   max-height: 0;
   margin: 0;
   overflow: hidden;
@@ -705,48 +666,29 @@ body {
   border-radius: 0 0 6px 6px;
   transition: max-height 0.35s ease, padding 0.35s ease;
 }
-
-.accordion-content p {
+.accordion__text {
   margin-top: 0;
 }
-
-.accordion-input:checked ~ .accordion-content {
+.accordion__input:checked ~ .accordion__content {
   max-height: 1000px;
   background-color: #f5f3ee;
 }
-
-.accordion-input:checked ~ .accordion-label {
+.accordion__input:checked ~ .accordion__label {
   background-color: #f5f3ee;
 }
-
-.accordion-label::after {
+.accordion__label::after {
   content: "+";
   float: right;
 }
-
-.accordion-input:checked + .accordion-label::after {
+.accordion__input:checked + .accordion__label::after {
   content: "-";
 }
 
-@media (max-width: 768px) {
-  .faq,
-  .faq__page,
-  .faq__accordions {
-    max-height: none;
-  }
-  .faq,
-  .faq__page {
-    padding: 24px;
-  }
-  .accordion {
-    margin: 8px 0;
-  }
-  .accordion-label {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-  }
+.accordion:has(.accordion__input:checked) {
+  border: 1px solid #ddd6c4;
+  border-radius: 8px;
 }
+
 @media screen and (max-width: 768px) {
   .header {
     display: grid;
@@ -795,7 +737,7 @@ body {
     left: 0;
     width: 16px;
     height: 2px;
-    background-color: #2F3A32;
+    background-color: #2f3a32;
     transition: 0.3s ease;
     border-radius: 2px;
   }
@@ -838,13 +780,13 @@ body {
     white-space: nowrap;
     padding: 8px 8px;
     font-size: 0px;
-    color: #FAF9F4;
+    color: #faf9f4;
     line-height: 1;
   }
   .header .book__button::after {
     content: "Записатися";
     font-size: 16px;
-    color: #FAF9F4;
+    color: #faf9f4;
     line-height: 1.2;
   }
   .space {
@@ -879,6 +821,37 @@ body {
     gap: 8px;
     align-items: stretch;
     width: fit-content;
+  }
+  .testimonials {
+    padding: 24px;
+  }
+  .testimonials__card {
+    padding: 24px;
+  }
+  .testimonials__article-grid {
+    grid-template-columns: 1fr;
+  }
+  .testimonials__article {
+    max-width: none;
+  }
+  .faq {
+    max-height: none;
+    padding: 24px;
+  }
+  .faq__page {
+    max-height: none;
+    padding: 24px;
+  }
+  .faq__accordions {
+    max-height: none;
+  }
+  .accordion {
+    margin: 8px 0;
+  }
+  .accordion__label {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
   }
 }
 @media screen and (max-width: 360px) {
