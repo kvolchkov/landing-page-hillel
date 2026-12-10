@@ -73,6 +73,7 @@ a {
 abbr[title] {
   border-bottom: none; /* 1 */
   text-decoration: underline; /* 2 */
+  -webkit-text-decoration: underline dotted;
   text-decoration: underline dotted; /* 2 */
 }
 
@@ -172,9 +173,9 @@ select {
  * Correct the inability to style clickable types in iOS and Safari.
  */
 button,
-[type=button],
-[type=reset],
-[type=submit] {
+[type='button'],
+[type='reset'],
+[type='submit'] {
   -webkit-appearance: button;
 }
 
@@ -182,9 +183,9 @@ button,
  * Remove the inner border and padding in Firefox.
  */
 button::-moz-focus-inner,
-[type=button]::-moz-focus-inner,
-[type=reset]::-moz-focus-inner,
-[type=submit]::-moz-focus-inner {
+[type='button']::-moz-focus-inner,
+[type='reset']::-moz-focus-inner,
+[type='submit']::-moz-focus-inner {
   border-style: none;
   padding: 0;
 }
@@ -193,9 +194,9 @@ button::-moz-focus-inner,
  * Restore the focus styles unset by the previous rule.
  */
 button:-moz-focusring,
-[type=button]:-moz-focusring,
-[type=reset]:-moz-focusring,
-[type=submit]:-moz-focusring {
+[type='button']:-moz-focusring,
+[type='reset']:-moz-focusring,
+[type='submit']:-moz-focusring {
   outline: 1px dotted ButtonText;
 }
 
@@ -239,8 +240,8 @@ textarea {
  * 1. Add the correct box sizing in IE 10.
  * 2. Remove the padding in IE 10.
  */
-[type=checkbox],
-[type=radio] {
+[type='checkbox'],
+[type='radio'] {
   box-sizing: border-box; /* 1 */
   padding: 0; /* 2 */
 }
@@ -248,8 +249,8 @@ textarea {
 /**
  * Correct the cursor style of increment and decrement buttons in Chrome.
  */
-[type=number]::-webkit-inner-spin-button,
-[type=number]::-webkit-outer-spin-button {
+[type='number']::-webkit-inner-spin-button,
+[type='number']::-webkit-outer-spin-button {
   height: auto;
 }
 
@@ -257,7 +258,7 @@ textarea {
  * 1. Correct the odd appearance in Chrome and Safari.
  * 2. Correct the outline style in Safari.
  */
-[type=search] {
+[type='search'] {
   -webkit-appearance: textfield; /* 1 */
   outline-offset: -2px; /* 2 */
 }
@@ -265,7 +266,7 @@ textarea {
 /**
  * Remove the inner padding in Chrome and Safari on macOS.
  */
-[type=search]::-webkit-search-decoration {
+[type='search']::-webkit-search-decoration {
   -webkit-appearance: none;
 }
 
@@ -311,575 +312,16 @@ template {
 }
 
 :root {
-  --font-family: 'Inter', sans-serif;
+  --font-family: 'Roboto', sans-serif;
 }
 
 @font-face {
-  font-family: "Inter 24pt";
-  src: url("..//fonts/inter/Inter24pt-Regular.woff2") format("woff2");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Inter 24pt";
-  src: url("..//fonts/inter/Inter24pt-SemiBold.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Inter 24pt";
-  src: url("..//fonts/inter/Inter28pt-Bold.woff2") format("woff2");
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: 400;
 }
 body {
-  font-family: "Inter 24pt", sans-serif;
-}
-
-.container {
-  padding: 0 max(15px, (100vw - 1440px) / 2);
-  box-sizing: border-box;
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-.book__button {
-  background-color: #55735f;
-  font-size: 16px;
-  font-weight: normal;
-  color: #FAF9F4;
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid #5C7A66;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.book__button:hover {
-  background-color: #5C7A66;
-  transition: 0.3s;
-}
-.book__button:focus {
-  background-color: #506b59;
-  transition: 0.3s;
-}
-
-.more__button {
-  background-color: #E3DDC9;
-  font-size: 16px;
-  font-weight: normal;
-  color: #2F3A32;
-  padding: 12px;
-  border-radius: 8px;
-  border: 1px solid #70796F;
-  cursor: pointer;
-}
-.more__button:hover {
-  background-color: rgba(236, 228, 201, 0.7960784314);
-  transition: 0.3s;
-}
-.more__button:focus {
-  background-color: #d3cbb2;
-  transition: 0.3s;
-}
-
-.header {
-  background-color: #fff;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 35px 24px;
-}
-.header__text {
-  font-size: 16px;
-  color: #2f3a32;
-  font-weight: 600;
-  padding-right: 5px;
-  padding-left: 5px;
-}
-.header__nav {
-  gap: 30px;
-}
-.header__nav__toggle {
-  display: none;
-}
-.header__list {
-  display: flex;
-  gap: 16px;
-  list-style: none;
-  font-size: 14px;
-  font-weight: 600;
-  color: #70796F;
-  padding-left: 18px;
-  padding-right: 18px;
-  margin: 0;
-}
-.header__link {
-  text-decoration: none;
-  color: #70796F;
-}
-.header__link--active {
-  color: #3F5647;
-}
-.header__link:after {
-  content: "";
-  display: block;
-  width: 100%;
-  height: 3px;
-  background-color: currentColor;
-  transform: scaleX(0);
-  transition: transform 0.3s;
-}
-.header__link:hover.header__link::after,
-.header__link .header__link:focus.header__link::after {
-  transform: scaleX(1);
-}
-
-.space {
-  width: 100%;
-  box-sizing: border-box;
-  background-color: #eff0e7;
-  margin-top: 0;
-  padding: 96px 120px;
-}
-.space__box {
-  background-color: #eae6dc;
-  max-width: 1200px;
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  margin: 0 auto;
-  padding-top: 160px;
-  padding-bottom: 160px;
-  text-align: center;
-}
-.space__title {
-  font-size: 72px;
-  font-weight: bold;
-  color: #2F3A32;
-  margin: 0 0 8px;
-  letter-spacing: -0.03em;
-  width: 100%;
-}
-.space__text {
-  width: 100%;
-  font-weight: 400;
-  margin: 0 0 32px;
-  font-size: 32px;
-  line-height: 1.4;
-  color: #70796F;
-  padding: 0;
-  letter-spacing: 0;
-  box-sizing: border-box;
-}
-.space__buttons {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-}
-
-.testimonials {
-  width: 100%;
-  max-width: 1440px;
-  margin-inline: auto;
-  max-height: none;
-  padding: 50px;
-  box-sizing: border-box;
-  background-color: #fff;
-  color: #2f3a32;
-}
-.testimonials__article-heading {
-  margin-bottom: 24px;
-  max-width: 222px;
-  max-height: 61px;
-}
-.testimonials__title {
-  font-size: 24px;
-  font-weight: 600;
-  margin-bottom: 8px;
-  letter-spacing: -2%;
-}
-.testimonials__article-grid {
-  display: grid;
-  justify-content: end;
-  margin-inline: auto;
-  max-width: 1072px;
-  max-height: none;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(1, 1fr);
-  grid-auto-columns: auto;
-  gap: 24px;
-}
-.testimonials__card {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 1200px;
-  max-height: none;
-  margin-inline: auto;
-  background-color: #f5f3ee;
-  gap: 48px;
-  padding: 64px;
-}
-.testimonials__article {
-  display: flex;
-  flex-direction: column;
-  max-width: 325px;
-  max-height: none;
-  padding: 24px;
-  gap: 24px;
-  border: 1px;
-  border-style: solid;
-  border-color: #eae6dc;
-  border-radius: 8px;
-  box-sizing: border-box;
-  min-width: 0;
-}
-.testimonials__avatar-block {
-  box-sizing: border-box;
-  max-width: 278px;
-  max-height: none;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-.testimonials__avatar-info {
-  display: flex;
-  flex-direction: column;
-  max-width: 225px;
-  max-height: none;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.testimonials__avatar-description {
-  color: #70796f;
-  font-size: 16px;
-  font-weight: 400;
-  margin-top: 8px;
-}
-.testimonials__description {
-  color: #70796f;
-  margin: 0px;
-  font-size: 20px;
-  font-weight: 400px;
-}
-.testimonials__article-header {
-  margin: 0;
-  max-width: 278px;
-  max-height: none;
-  font-size: 24px;
-  font-weight: 600;
-  letter-spacing: -2%;
-}
-.testimonials__avatar {
-  max-width: 40px;
-  max-height: 40px;
-  border-radius: 50%;
-}
-.testimonials__avatar-header {
-  color: #70796f;
-  font-size: 16px;
-  font-weight: 600;
-  margin: 0px;
-}
-
-.faq {
-  width: 100%;
-  max-width: 1440px;
-  margin-inline: auto;
-  max-height: 743px;
-  padding: 50px;
-  box-sizing: border-box;
-  background-color: #fff;
-  color: #2f3a32;
-}
-.faq__page {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 1200px;
-  max-height: 645px;
-  margin-inline: auto;
-  background-color: #f5f3ee;
-  gap: 48px;
-  padding: 64px;
-}
-.faq__header {
-  margin: 0 auto 24px;
-  max-width: 187px;
-  max-height: 61px;
-}
-.faq__title {
-  font-size: 24px;
-  font-weight: 600;
-  margin-bottom: 8px;
-  letter-spacing: -2%;
-}
-.faq__description {
-  color: #70796f;
-  margin: 0px;
-  font-size: 20px;
-  font-weight: 400px;
-  text-align: center;
-}
-.faq__accordions {
-  margin: 0 auto 24px;
-  max-width: 640px;
-  max-height: 408px;
-}
-
-.accordion {
-  max-width: 640px;
-  margin: 8px;
-}
-.accordion__input {
-  display: none;
-}
-.accordion__label {
-  display: block;
-  cursor: pointer;
-  padding: 16px;
-  background-color: #eae6dc;
-  font-weight: 600px;
-  border: 1px;
-  border-radius: 8px;
-  border-color: #ddd6c4;
-}
-.accordion__content {
-  max-height: 0;
-  margin: 0;
-  overflow: hidden;
-  padding: 0 1em;
-  border-radius: 0 0 6px 6px;
-  transition: max-height 0.35s ease, padding 0.35s ease;
-}
-.accordion__text {
-  margin-top: 0;
-}
-.accordion__input:checked ~ .accordion__content {
-  max-height: 1000px;
-  background-color: #f5f3ee;
-}
-.accordion__input:checked ~ .accordion__label {
-  background-color: #f5f3ee;
-}
-.accordion__label::after {
-  content: "+";
-  float: right;
-}
-.accordion__input:checked + .accordion__label::after {
-  content: "-";
-}
-
-.accordion:has(.accordion__input:checked) {
-  border: 1px solid #ddd6c4;
-  border-radius: 8px;
-}
-
-@media screen and (max-width: 768px) {
-  .header {
-    display: grid;
-    grid-template-columns: 1fr auto auto;
-    align-items: center;
-    gap: 16px;
-    position: relative;
-    padding: 16px 17px;
-  }
-  .header__text {
-    font-size: 16px;
-  }
-  .header__nav {
-    position: static;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  .header__list {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 20px;
-    background-color: #f0e6ce;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-10px);
-    transition: 0.3s ease;
-  }
-  .header__toggle {
-    display: block;
-    position: relative;
-    width: 24px;
-    height: 24px;
-    cursor: pointer;
-  }
-  .header__toggle span {
-    position: absolute;
-    left: 0;
-    width: 16px;
-    height: 2px;
-    background-color: #2f3a32;
-    transition: 0.3s ease;
-    border-radius: 2px;
-  }
-  .header__toggle span:nth-child(1) {
-    top: 5px;
-  }
-  .header__toggle span:nth-child(2) {
-    top: 13px;
-    transform: translateY(-50%);
-  }
-  .header__toggle span:nth-child(3) {
-    top: 18px;
-  }
-  .header #nav-toggle:checked ~ .header__list {
-    padding: 20px 0;
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-  }
-  .header #nav-toggle:checked ~ .header__toggle span:nth-child(1) {
-    top: 50%;
-    transform: translateY(-50%) rotate(45deg);
-  }
-  .header #nav-toggle:checked ~ .header__toggle span:nth-child(2) {
-    opacity: 0;
-  }
-  .header #nav-toggle:checked ~ .header__toggle span:nth-child(3) {
-    bottom: auto;
-    top: 50%;
-    transform: translateY(-50%) rotate(-45deg);
-  }
-  .header #nav-toggle:focus-visible ~ .header__toggle {
-    outline: 2px solid #1d284b;
-    outline-offset: 3px;
-    border-radius: 4px;
-  }
-  .header .book__button {
-    width: fit-content;
-    min-width: 0;
-    white-space: nowrap;
-    padding: 8px 8px;
-    font-size: 0px;
-    color: #faf9f4;
-    line-height: 1;
-  }
-  .header .book__button::after {
-    content: "Записатися";
-    font-size: 16px;
-    color: #faf9f4;
-    line-height: 1.2;
-  }
-  .space {
-    padding: 64px 16px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  .space__box {
-    padding-top: 96px;
-    padding-bottom: 96px;
-    max-width: 736px;
-  }
-  .space__title {
-    font-size: 48px;
-    letter-spacing: -0.02em;
-    padding: 0;
-  }
-  .space__text {
-    font-size: 32px;
-    letter-spacing: 0;
-    flex-wrap: wrap;
-    padding-left: 30px;
-    padding-right: 30px;
-  }
-  .space .book__button {
-    padding: 12px 38px;
-  }
-  .space__buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    align-items: stretch;
-    width: fit-content;
-  }
-  .testimonials {
-    padding: 24px;
-  }
-  .testimonials__card {
-    padding: 24px;
-  }
-  .testimonials__article-grid {
-    grid-template-columns: 1fr;
-  }
-  .testimonials__article {
-    max-width: none;
-  }
-  .faq {
-    max-height: none;
-    padding: 24px;
-  }
-  .faq__page {
-    max-height: none;
-    padding: 24px;
-  }
-  .faq__accordions {
-    max-height: none;
-  }
-  .accordion {
-    margin: 8px 0;
-  }
-  .accordion__label {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-  }
-}
-@media screen and (max-width: 360px) {
-  .header {
-    padding: 12px 8px;
-    display: grid;
-    gap: 12px;
-  }
-  .space {
-    padding: 0;
-    margin: 0;
-  }
-  .space__box {
-    padding-top: 120px;
-    padding-left: 8px;
-    padding-right: 8px;
-  }
-  .space__title {
-    font-size: 36px;
-    letter-spacing: -0.02em;
-  }
-  .space__text {
-    font-size: 18px;
-    padding-left: 2px;
-    padding-right: 2px;
-    margin-bottom: 40px;
-    color: #2F3A32;
-  }
+  font-family: 'Roboto', sans-serif;
 }
 
 /*# sourceMappingURL=style.css.map */

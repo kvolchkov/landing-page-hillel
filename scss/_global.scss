@@ -25,7 +25,12 @@
 }
 
 body {
-  font-family: 'Inter 24pt', sans-serif;
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.55;
+  overflow-x: hidden;
 }
 
 .container {

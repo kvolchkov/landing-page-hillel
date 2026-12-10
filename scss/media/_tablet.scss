@@ -1,3 +1,25 @@
+@use '../vars' as *;
+
+@media (min-width: 768px) and (max-width: 1042px) {
+  .about {
+    padding: 64px 16px 64px;
+
+    &__card {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 24px;
+    }
+  }
+
+  .services {
+    padding: 64px 16px 64px;
+
+    &__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+  }
+}
 @use '../vars' as vars;
 
 @media screen and (max-width: 768px) {

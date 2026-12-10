@@ -1,10 +1,11 @@
 @use 'normalize';
-@use 'vars';
+// @use 'vars';
 @use 'global';
 
 @use 'parts/buttons';
 @use 'parts/header';
 @use 'parts/space';
+@use 'parts/about';
 @use 'parts/services';
 @use 'parts/testimonials';
 @use 'parts/faq';
