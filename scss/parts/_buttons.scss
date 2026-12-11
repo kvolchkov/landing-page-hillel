@@ -1,0 +1,45 @@
+@use '../vars' as vars;
+
+.book__button{
+    background-color: vars.$brand-color;
+    font-size: 16px;
+    font-weight: normal;
+    color: #FAF9F4;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #5C7A66;
+    cursor: pointer;
+    white-space: nowrap;
+    
+    &:hover{
+        background-color: #5C7A66;
+        transition: 0.3s;
+    }
+    
+    &:focus{
+        background-color: #506b59;
+        transition: 0.3s;
+    }
+}
+
+.more__button{
+    background-color: #E3DDC9;
+    font-size: 16px;
+    font-weight: normal;
+    color: #2F3A32;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #70796F;
+    cursor: pointer;
+
+    &:hover{
+        background-color: #ece4c9cb;
+        transition: 0.3s;
+    }
+    
+    &:focus{
+        background-color: #d3cbb2;
+        transition: 0.3s;
+    }
+
+}
