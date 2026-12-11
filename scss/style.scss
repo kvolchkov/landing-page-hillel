@@ -270,6 +270,16 @@ a {
   }
 }
 
+@media (min-width: 821px) {
+  .consultation-content {
+    max-width: 900px;
+  }
+
+  .consultation h2 {
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: $mobile) {
   .consultation {
     margin-top: 21px;
