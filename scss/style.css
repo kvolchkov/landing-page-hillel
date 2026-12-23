@@ -1,0 +1,365 @@
+@charset "UTF-8";
+/* =================================
+   Змінні SCSS
+================================= */
+/* =================================
+   Зелений блок запису
+================================= */
+.consultation {
+  background-color: #557563;
+  color: #ffffff;
+  text-align: center;
+  padding: 110px 20px 65px;
+  width: 100%;
+}
+.consultation h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+.consultation-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.consultation-content > p {
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 650px;
+  margin: 0 auto 65px;
+}
+.consultation-button {
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: #f6f1e9;
+  color: #354a3e;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 4px;
+}
+.consultation-button:hover {
+  background-color: #e7dfd4;
+}
+.consultation-contacts {
+  margin-top: 25px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* =================================
+   Нижній футер
+================================= */
+.site-footer {
+  background-color: #faf9f6;
+  color: #252525;
+  padding: 30px 24px 80px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1fr;
+  gap: 35px;
+}
+
+.footer-brand h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+.footer-brand p {
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-column h4 {
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+.footer-column p {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+/* Спільні стилі посилань */
+.footer-column a,
+.footer-socials a {
+  display: block;
+  color: #333333;
+  font-size: 13px;
+  text-decoration: none;
+  margin-bottom: 12px;
+}
+.footer-column a:hover,
+.footer-socials a:hover {
+  text-decoration: underline;
+}
+
+/* =================================
+   Адаптація під планшет
+================================= */
+@media (max-width: 768px) {
+  .consultation {
+    padding: 75px 20px 50px;
+  }
+  .consultation-content > p {
+    margin-bottom: 40px;
+  }
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+/* =================================
+   Адаптація під телефон
+================================= */
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
+
+/* Compiled counterpart of style.scss for direct local preview. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: #1f2d26;
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.consultation {
+  padding: 118px 48px 78px;
+  background: #416957;
+}
+.consultation-content { max-width: 760px; }
+.consultation h2 {
+  margin: 0;
+  font-size: clamp(38px, 3.5vw, 52px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+.consultation-content > p {
+  max-width: 535px;
+  margin: 25px auto 34px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+.consultation-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 16px 26px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: #f6f1e9;
+  color: #1f2d26;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.15;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+.consultation-button:hover { background: #e9e0d4; transform: translateY(-1px); }
+.consultation-button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.consultation-contacts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 26px;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.consultation-contacts a { text-decoration: none; }
+.consultation-contacts a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.consultation-contacts a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.site-footer { padding: 72px 48px 76px; background: #f8f7f3; }
+.footer-container {
+  grid-template-columns: minmax(245px, 1.55fr) repeat(3, minmax(140px, 1fr));
+  gap: 48px;
+  max-width: 1200px;
+}
+.footer-brand { padding-top: 1px; }
+.footer-brand p { margin: 9px 0 22px; color: #5c645f; font-size: 14px; line-height: 1.4; }
+.footer-name {
+  color: #1f2d26;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+  text-decoration: none;
+}
+.footer-name:focus-visible { outline: 2px solid #416957; outline-offset: 4px; }
+.footer-socials { gap: 10px; }
+.footer-socials a {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  margin: 0;
+  border: 1px solid #dfdfd8;
+  border-radius: 50%;
+  color: #1f2d26;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+.footer-socials a:hover { border-color: #416957; background: #416957; color: #fff; }
+.footer-socials a:focus-visible { outline: 2px solid #416957; outline-offset: 3px; }
+.footer-socials svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+.footer-socials a:last-child svg { fill: currentColor; stroke: none; }
+.footer-column { margin: 0; }
+.footer-column h3 {
+  margin: 0 0 19px;
+  color: #1f2d26;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.footer-column ul { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.footer-column a, .footer-column p {
+  margin: 0;
+  color: #5c645f;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.45;
+}
+.footer-column a { text-decoration: none; }
+.footer-column a:hover { color: #1f2d26; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.footer-column a:focus-visible { outline: 2px solid #416957; outline-offset: 3px; }
+.footer-contacts { display: grid; align-content: start; gap: 12px; }
+.footer-contacts h3 { margin-bottom: 7px; }
+@media (max-width: 820px) {
+  .consultation { padding: 90px 32px 64px; }
+  .site-footer { padding: 58px 32px 62px; }
+  .footer-container { grid-template-columns: minmax(210px, 1.3fr) repeat(2, 1fr); gap: 44px 32px; }
+  .footer-contacts { grid-column: 2; }
+}
+@media (max-width: 560px) {
+  .consultation { padding: 72px 24px 51px; }
+  .consultation h2 { font-size: 35px; line-height: 1.1; }
+  .consultation-content > p { margin: 20px auto 28px; font-size: 15px; line-height: 1.55; }
+  .consultation-button { width: 100%; min-height: 52px; padding-inline: 16px; }
+  .consultation-contacts { flex-wrap: wrap; gap: 5px 8px; max-width: 280px; margin: 23px auto 0; font-size: 12px; }
+  .site-footer { padding: 52px 24px 58px; }
+  .footer-container { grid-template-columns: 1fr; gap: 38px; }
+  .footer-brand { padding-bottom: 2px; }
+  .footer-brand p { margin-bottom: 19px; }
+  .footer-name { font-size: 20px; }
+  .footer-column h3 { margin-bottom: 16px; }
+  .footer-column ul { gap: 11px; }
+  .footer-contacts { grid-column: auto; gap: 11px; }
+  .footer-contacts h3 { margin-bottom: 5px; }
+}
+
+/* Reference-aligned footer proportions. */
+body { color: #3d3d3b; }
+.consultation { padding: 160px 48px 58px; background: #55735f; }
+.consultation-content { max-width: 650px; }
+.consultation h2 {
+  font-size: clamp(42px, 4.6vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+.consultation-content > p {
+  max-width: 640px;
+  margin: 10px auto 113px;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.consultation-button {
+  min-height: 31px;
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 400;
+}
+.consultation-contacts { gap: 5px; margin-top: 11px; font-size: 10px; }
+.site-footer { padding: 20px 48px 100px; background: #f5f3ee; }
+.footer-container {
+  grid-template-columns: 132px 133px 134px 1fr;
+  gap: 40px;
+  max-width: 710px;
+}
+.footer-brand { padding-top: 1px; }
+.footer-brand p { display: none; }
+.footer-name {
+  color: #3d3d3b;
+  font-size: 12px;
+  letter-spacing: -0.02em;
+}
+.footer-name:focus-visible,
+.footer-socials a:focus-visible,
+.footer-column a:focus-visible { outline-color: #55735f; }
+.footer-socials { gap: 8px; margin-top: 18px; }
+.footer-socials a {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  color: #3d3d3b;
+}
+.footer-socials a:hover { border-color: transparent; background: transparent; color: #55735f; }
+.footer-socials svg { width: 16px; height: 16px; }
+.footer-socials a:last-child svg { fill: none; stroke: currentColor; }
+.footer-socials .social-play { fill: currentColor; stroke: none; }
+.footer-column h3 {
+  margin: 0 0 17px;
+  color: #3d3d3b;
+  font-size: 11px;
+  font-style: normal;
+}
+.footer-column ul { gap: 9px; }
+.footer-column a,
+.footer-column p { color: #4f514c; font-size: 11px; }
+.footer-contacts { gap: 9px; }
+.footer-contacts h3 { margin-bottom: 8px; }
+@media (max-width: 820px) {
+  .consultation { padding: 125px 32px 55px; }
+  .site-footer { padding: 38px 32px 72px; }
+  .footer-container { grid-template-columns: repeat(2, minmax(150px, 1fr)); gap: 42px 32px; }
+}
+@media (max-width: 560px) {
+  .consultation { margin-top: 21px; padding: 76px 12px 37px; }
+  .consultation h2 { max-width: 205px; margin-inline: auto; font-size: 24px; line-height: 1.08; }
+  .consultation-content > p { max-width: 190px; margin: 8px auto 55px; font-size: 15px; line-height: 1.2; }
+  .consultation-button { width: 100%; min-height: 25px; padding: 6px 10px; font-size: 10px; }
+  .consultation-contacts { gap: 3px 5px; max-width: 200px; margin-top: 17px; font-size: 10px; line-height: 1.3; }
+  .site-footer { padding: 42px 24px 58px; }
+  .footer-container { grid-template-columns: 1fr; gap: 34px; }
+  .footer-name { font-size: 16px; }
+}
+
+/* Exact social-mark treatment from the footer reference. */
+.footer-socials { flex-wrap: nowrap; gap: 7px; }
+.footer-socials .social-play { fill: #f5f3ee; stroke: none; }
+.footer-socials .social-youtube-box,
+.footer-socials .social-linkedin-box { fill: currentColor; stroke: none; }
+.footer-socials .social-linkedin-mark { fill: none; stroke: #f5f3ee; stroke-width: 1.65; }
+
+@media (min-width: 821px) {
+  .consultation-content { max-width: 900px; }
+  .consultation h2 { white-space: nowrap; }
+}
